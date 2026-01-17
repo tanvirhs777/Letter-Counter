@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letter Counter</title>
+    <link rel="icon" type="image/svg+xml" href="favicon1.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Letter Counter</h1>
+    
+    <div class="info">
+        <strong>Instructions:</strong> Paste or type your text below to count letters, spaces, and words.
+    </div>
+
+    <textarea id="inputText" placeholder="Paste or type your text here..."></textarea>
+    
+    <button onclick="analyzeText()">Analyze Text</button>
+    
+    <div id="result"></div>
+
+    <div id="organizedWords" class="organized-output" style="display: none;"></div>
+
+    <div style="display: flex; gap: 10px; margin-top: 20px;">
+        <button onclick="clearText()" style="background-color: #f44336;">Clear All</button>
+        <button onclick="copyText()" style="background-color: #2196F3;">Copy</button>
+    </div>
+
+
+</body>
+</html>
